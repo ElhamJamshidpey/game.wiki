@@ -2,9 +2,9 @@ Welcome to the game wiki!
 this game is African Board Game
 
 This game not completed and I designed the structure of the game.
-(some methods in TraditionalStrategy don't implemented,they have just comments)
-I didn't implement unit tests completely,just implement a class with some method for sample.
-I use a strategy pattern beacuse this game can play with various strategies,TraditionalStrategy is just one of them.
+(some methods in TraditionalStrategy don't implemented ,they have just comments)
+I didn't implement unit tests completely ,just implement a class with some method for sample.
+I use a strategy pattern because this game can play with various strategies,TraditionalStrategy is just one of them.
 As you see, I use vaadin for front end.
 
 How run this game:
